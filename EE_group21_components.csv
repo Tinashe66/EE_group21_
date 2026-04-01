@@ -1,0 +1,7 @@
+﻿Name,Quantity,Component
+"R1, R2",2,"220 Ω Resistor"
+"U1",1," Arduino Uno R3"
+"S1",1," Pushbutton"
+"UDisplay",1," LCD 16 x 2"
+"Rpot3",1,"10 kΩ Potentiometer"
+"D2",1,"Red LED"
